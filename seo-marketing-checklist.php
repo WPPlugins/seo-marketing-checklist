@@ -3,11 +3,11 @@
  * Seo Marketing Checklist
  *
  * Plugin Name:       Seo Marketing Checklist
- * Plugin URI:        https://prwirepro.com/contact-us
+ * Plugin URI:        https://pressreleasereviews.com/contact-us
  * Description:       Seo Marketing Checklist is a simple checklist you can use to easily advertise and promote your website.
- * Version:           2.0
- * Author:            seomarketingchecklist
- * Author URI:        https://prwirepro.com
+ * Version:           2.1
+ * Author:            pressreleasereviews
+ * Author URI:        https://pressreleasereviews.com
  * License:           GPL-2.0+
  * License URI:       http://www.gnu.org/licenses/gpl-2.0.txt
  * Text Domain:       seo-marketing-checklist
@@ -42,7 +42,7 @@ define("SEOMARKETINGCHECKLIST_DEBUG",false);  //change false for distribution
 
 /**
  * Base Class Plugin
- * @author seomarketingchecklist
+ * @author lightimagemedia
  *
  * @access public
  * @version 2.0

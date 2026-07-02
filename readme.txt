@@ -1,10 +1,10 @@
 === Seo Marketing Checklist ===
 Contributors: lightimagemedia
-Donate link: https://prwirepro.com
+Donate link: https://pressreleasereviews.com
 Tags: search engine optimization, Seo Marketing Checklist, seo
 Requires at least: 5.4
 Tested up to: 7.0
-Stable tag: 2.0
+Stable tag: 2.1
 Requires PHP: 5.2.4
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -14,7 +14,7 @@ Seo Marketing Checklist is a simple checklist you can use to easily advertise an
 == Description ==
 Seo Marketing Checklist is a simple checklist you can use to easily advertise and promote your website. Quick access to the best seo tools so you can quickly promote your website. 
 
-For more information about the plugin or for plugin support please visit us online at [https://prwirepro.com](https://prwirepro.com "https://prwirepro.com")
+For more information about the plugin or for plugin support please visit us online at [https://pressreleasereviews.com](https://pressreleasereviews.com "https://pressreleasereviews.com")
 
 
 == Installation ==
@@ -48,7 +48,7 @@ This plugin is safe and fully tested with all current version of WordPress. Work
 
 = How can i find more information about the plugin? =
 
-For any additional questions please contact support at anytime. You can use our contact form on our website or contact support through our email - Contact [PR Wire Pro Support](https://prwirepro.com "PR Wire Pro Support") 
+For any additional questions please contact support at anytime. You can use our contact form on our website or contact support through our email - Contact [Support](https://pressreleasereviews.com "Support") 
 
 == Changelog ==
 
