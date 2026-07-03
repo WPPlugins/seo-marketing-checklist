@@ -5,8 +5,8 @@
  * Plugin Name:       Seo Marketing Checklist
  * Plugin URI:        https://pressreleasereviews.com/contact-us
  * Description:       Seo Marketing Checklist is a simple checklist you can use to easily advertise and promote your website.
- * Version:           2.1
- * Author:            pressreleasereviews
+ * Version:           2.2
+ * Author:            lightimagemedia
  * Author URI:        https://pressreleasereviews.com
  * License:           GPL-2.0+
  * License URI:       http://www.gnu.org/licenses/gpl-2.0.txt
@@ -31,7 +31,7 @@ define("SEOMARKETINGCHECKLIST_EXEC",true);
 define("SEOMARKETINGCHECKLIST_PATH",dirname(__FILE__));
 define("SEOMARKETINGCHECKLIST_DIR",basename(SEOMARKETINGCHECKLIST_PATH));
 define("SEOMARKETINGCHECKLIST_URL",plugins_url("/",__FILE__));
-define("SEOMARKETINGCHECKLIST_VERSION","2.0"); 
+define("SEOMARKETINGCHECKLIST_VERSION","2.2"); 
 
 /**
  * Debug Mode
@@ -45,7 +45,7 @@ define("SEOMARKETINGCHECKLIST_DEBUG",false);  //change false for distribution
  * @author lightimagemedia
  *
  * @access public
- * @version 2.0
+ * @version 2.2
  * @package Seo Marketing Checklist
  *
  **/
@@ -199,7 +199,7 @@ table#t01 th {
 			<button class="<?php echo esc_attr('tablinks') ?>" onclick="openTabs(<?php echo esc_attr('event') ?>, '<?php echo esc_attr('Help') ?>')" id="defaultOpen">Plugin Installation</button>
 		
 		
-	<button class="<?php echo esc_attr('tablinks') ?>" onclick="openTabs(<?php echo esc_attr('event') ?>, '<?php echo esc_attr('About') ?>')">About PRWIREPRO</button>
+	<button class="<?php echo esc_attr('tablinks') ?>" onclick="openTabs(<?php echo esc_attr('event') ?>, '<?php echo esc_attr('About') ?>')">About Press Release Reviews</button>
 		
 	</div>
 	
@@ -501,7 +501,7 @@ table#t01 th {
 		<?php echo sprintf(
 	/* translators: %s: Link */
     esc_html__( 'Link:  %s', 'seo-marketing-checklist' ),
-    '<a href="https://Prwirepro.com" target="_blank">' . esc_html__( 'Prwirepro.com', 'seo-marketing-checklist' ) . '</a>' ); ?>
+    '<a href="https://pressreleasereviews.com" target="_blank">' . esc_html__( 'pressreleasereviews.com', 'seo-marketing-checklist' ) . '</a>' ); ?>
 	  
 	  </td>
    <td>Yes</td> 
@@ -662,7 +662,7 @@ table#t01 th {
 
 	2. Activate the plugin through the ‘Plugins’ menu in WordPress<br><br>
 		
-		For plugin support please contact PRWIREPRO at anytime through our website or email. 
+		For plugin support please contact Press Release Reviews at anytime through our website or email. 
 <br><br>
 </p>
 	
@@ -681,7 +681,7 @@ Distribute your press release top news outlets, including Yahoo Finance, AP News
 <br><br>
 <strong>Graphic Design & High Quality Banner AD Design Services</strong>
 <br>
-Start your graphic design project today with PRWIREPRO. We provide multiple Concepts, text/Content Variations, AD & Color Variations. Optimized sales graphics to help increase website conversion rates. Hire a designer to quickly complete your next AD or next graphic design project anytime. 
+Start your graphic design project today with Press Release Reviews. We provide multiple Concepts, text/Content Variations, AD & Color Variations. Optimized sales graphics to help increase website conversion rates. Hire a designer to quickly complete your next AD or next graphic design project anytime. 
 <br><br>
 <strong>Copy Writing Services</strong>
 <br>
@@ -690,7 +690,7 @@ Hire a copy writer now to quickly write the content for your press release. Pres
 <?php echo sprintf(
 	/* translators: %s: Link */
     esc_html__( 'To learn more about all of the services we offer, please visit our website online at   %s', 'seo-marketing-checklist' ),
-    '<a href="https://prwirepro.com" target="_blank">' . esc_html__( 'https://prwirepro.com', 'seo-marketing-checklist' ) . '</a>' ); ?> 
+    '<a href="https://pressreleasereviews.com" target="_blank">' . esc_html__( 'https://pressreleasereviews.com', 'seo-marketing-checklist' ) . '</a>' ); ?> 
 	
 	
 	</p>
