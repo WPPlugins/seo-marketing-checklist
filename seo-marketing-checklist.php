@@ -3,11 +3,11 @@
  * Seo Marketing Checklist
  *
  * Plugin Name:       Seo Marketing Checklist
- * Plugin URI:        https://pressreleasereviews.com/contact-us
+ * Plugin URI:        https://pressreleaseviews.com/contact-us
  * Description:       Seo Marketing Checklist is a simple checklist you can use to easily advertise and promote your website.
- * Version:           2.2
+ * Version:           2.3
  * Author:            lightimagemedia
- * Author URI:        https://pressreleasereviews.com
+ * Author URI:        https://pressreleaseviews.com
  * License:           GPL-2.0+
  * License URI:       http://www.gnu.org/licenses/gpl-2.0.txt
  * Text Domain:       seo-marketing-checklist
@@ -31,7 +31,7 @@ define("SEOMARKETINGCHECKLIST_EXEC",true);
 define("SEOMARKETINGCHECKLIST_PATH",dirname(__FILE__));
 define("SEOMARKETINGCHECKLIST_DIR",basename(SEOMARKETINGCHECKLIST_PATH));
 define("SEOMARKETINGCHECKLIST_URL",plugins_url("/",__FILE__));
-define("SEOMARKETINGCHECKLIST_VERSION","2.2"); 
+define("SEOMARKETINGCHECKLIST_VERSION","2.3"); 
 
 /**
  * Debug Mode
@@ -45,7 +45,7 @@ define("SEOMARKETINGCHECKLIST_DEBUG",false);  //change false for distribution
  * @author lightimagemedia
  *
  * @access public
- * @version 2.2
+ * @version 2.3
  * @package Seo Marketing Checklist
  *
  **/
@@ -658,12 +658,9 @@ table#t01 th {
 	<h1 style="<?php echo esc_attr('color:#4d4d4d; font-size:33px; font-weight:bold;') ?>"><?php esc_html_e('Installation', 'seo-marketing-checklist') ?></h1> 
 		
     
-	<p style="<?php echo esc_attr('color:#4d4d4d; font-size: 17px;') ?>">1.Unzip and Upload seo-marketing-checklist.zip to the /wp-content/plugins/ directory<br><br>
-
-	2. Activate the plugin through the ‘Plugins’ menu in WordPress<br><br>
+	<p style="<?php echo esc_attr('color:#4d4d4d; font-size: 17px;') ?>"><strong>Option 1.</strong> Upload, install and then activate the plugin through the wordpress dashboard <br><br>
+	<strong>Option 2.</strong> Extract and upload the zip files contents directly to the directory /wp-content/plugins/seo-marketing-checklist and then go to the installed plugins page in your WordPress dashboard and activate the plugin.<br><br>
 		
-		For plugin support please contact Press Release Reviews at anytime through our website or email. 
-<br><br>
 </p>
 	
 	</div>
@@ -674,23 +671,21 @@ table#t01 th {
  <h1 style="<?php echo esc_attr('color:#4d4d4d; font-size:33px; font-weight:bold;') ?>"><?php esc_html_e('About', 'seo-marketing-checklist') ?></h1> 
 <p style="<?php echo esc_attr('color:#4d4d4d; font-size: 17px;') ?>">
 	
-	
-	<strong>Press Release Distribution Services - Next Day News Distribution Services - 24/7 Support Team</strong>
-<br>
-Distribute your press release top news outlets, including Yahoo Finance, AP News, Digital Journal and more. Full distribution reports provided in pdf format same day of publication. Sign up now and publish anytime. Excellent 24/7 Fast Support. Press Release Writing & Design Services Available – 24 Hour Customer Support Team – Schedule & Publish as early as tomorrow.
+Press release distribution services<br>
+Find the best press release distribution services available online. Distribute your press release top news outlets. Submit a press release to AP News, Yahoo Finance, USA Today, Business Insider or Digital Journal.
 <br><br>
-<strong>Graphic Design & High Quality Banner AD Design Services</strong>
-<br>
-Start your graphic design project today with Press Release Reviews. We provide multiple Concepts, text/Content Variations, AD & Color Variations. Optimized sales graphics to help increase website conversion rates. Hire a designer to quickly complete your next AD or next graphic design project anytime. 
+Graphic design services<br>
+Hire a graphic designer to create an Ad graphic for your next press release. High quality banner ad design services available online. Multiple color and text variations for split testing and optimizing conversions - Ad Design Services - Conversion optimization services
 <br><br>
-<strong>Copy Writing Services</strong>
-<br>
-Hire a copy writer now to quickly write the content for your press release. Press release copy writing services. – Increase conversions and views of your press release with unique and well written press release content. SEO copy writing, keyword research, keyword targeted urls. Unlimited Revisions · Original Content – Excellent, Fast 24×7 Customer Support.
+Copy writing services<br>
+Increase views of your press release with unique and well written content.
+Copy Writing Services - Online press release writing services
 <br><br>
+
 <?php echo sprintf(
 	/* translators: %s: Link */
-    esc_html__( 'To learn more about all of the services we offer, please visit our website online at   %s', 'seo-marketing-checklist' ),
-    '<a href="https://pressreleasereviews.com" target="_blank">' . esc_html__( 'https://pressreleasereviews.com', 'seo-marketing-checklist' ) . '</a>' ); ?> 
+    esc_html__( 'To learn more please visit %s', 'seo-marketing-checklist' ),
+    '<a href="https://pressreleaseviews.com" target="_blank">' . esc_html__( 'https://pressreleaseviews.com', 'seo-marketing-checklist' ) . '</a>' ); ?> 
 	
 	
 	</p>

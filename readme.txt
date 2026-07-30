@@ -1,10 +1,9 @@
 === Seo Marketing Checklist ===
 Contributors: lightimagemedia
-Donate link: https://pressreleasereviews.com
-Tags: search engine optimization, Seo Marketing Checklist, seo
+Tags: search engine optimization, seo marketing checklist, seo
 Requires at least: 5.4
 Tested up to: 7.0
-Stable tag: 2.2
+Stable tag: 2.3
 Requires PHP: 5.2.4
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -14,14 +13,16 @@ Seo Marketing Checklist is a simple checklist you can use to easily advertise an
 == Description ==
 Seo Marketing Checklist is a simple checklist you can use to easily advertise and promote your website. Quick access to the best seo tools so you can quickly promote your website. 
 
-For more information about the plugin or for plugin support please visit us online at [https://pressreleasereviews.com](https://pressreleasereviews.com "https://pressreleasereviews.com")
+For plugin support please visit the WordPress.org plugin support page at [https://wordpress.org/support/plugin/seo-marketing-checklist](https://wordpress.org/support/plugin/seo-marketing-checklist "https://wordpress.org/support/plugin/seo-marketing-checklist") 
+
+For more information about the plugin please visit [https://pressreleaseviews.com](https://pressreleaseviews.com "https://pressreleaseviews.com")
 
 
 == Installation ==
 
-1. Upload & Install the zip file through your wordpress plugin panel or Upload the zip files folder contents to the `/wp-content/plugins/` directory and Activate the plugin through the 'Plugins' menu in WordPress.
+**Option 1.** Upload, install and then activate the plugin through the wordpress dashboard. 
 
-2. Open the dashboard from within your wordpress panel.
+**Option 2.** Extract and upload the zip files contents directly to the directory /wp-content/plugins/seo-marketing-checklist and then go to the installed plugins page in your WordPress dashboard and activate the plugin.
 
 
 == Screenshots ==
@@ -46,11 +47,10 @@ This plugin has been tested up to version 5.4 of WordPress.
 
 This plugin is safe and fully tested with all current version of WordPress. Works fine with all other plugins, works perfectly with yoast wordpress seo plugin, contact form 7, akismet, also jetpack, and also works perfectly with any theme, no compatibility issues with any plugins or any other themes. This plugin is tested and safe for your wp site or blog and fully responsive and tested in all browsers.
 
-= How can i find more information about the plugin? =
-
-For any additional questions please contact support at anytime. You can use our contact form on our website or contact support through our email - Contact [Support](https://pressreleasereviews.com "Support") 
-
 == Changelog ==
+
+= 2.3 =
+* Minor updates to plugin, no major changes to plugin code.
 
 = Release SEO Marketing CHecklist Version 2.0 =
 

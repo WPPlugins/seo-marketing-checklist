@@ -60,11 +60,11 @@ msgstr ""
 
 #. Author URI of the plugin
 #: seo-marketing-checklist.php:693
-msgid "https://pressreleasereviews.com"
+msgid "https://pressreleaseviews.com"
 msgstr ""
 
 #. URI of the plugin
-msgid "https://pressreleasereviews.com/contact-us"
+msgid "https://pressreleaseviews.com/contact-us"
 msgstr ""
 
 #: seo-marketing-checklist.php:658
@@ -123,10 +123,6 @@ msgstr ""
 msgid "Prlog.org"
 msgstr ""
 
-#: seo-marketing-checklist.php:504
-msgid "Prwirepro.com"
-msgstr ""
-
 #: seo-marketing-checklist.php:190
 msgid "SEO Marketing Checklist"
 msgstr ""
@@ -142,7 +138,7 @@ msgid ""
 msgstr ""
 
 #. Author of the plugin
-msgid "seomarketingchecklist"
+msgid "lightimagemedia"
 msgstr ""
 
 #: seo-marketing-checklist.php:609 seo-marketing-checklist.php:638
