@@ -2,8 +2,8 @@
 Contributors: lightimagemedia
 Tags: search engine optimization, seo marketing checklist, seo
 Requires at least: 5.4
-Tested up to: 7.0
-Stable tag: 2.3
+Tested up to: 7.1
+Stable tag: 2.4
 Requires PHP: 5.2.4
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -15,7 +15,7 @@ Seo Marketing Checklist is a simple checklist you can use to easily advertise an
 
 For plugin support please visit the WordPress.org plugin support page at [https://wordpress.org/support/plugin/seo-marketing-checklist](https://wordpress.org/support/plugin/seo-marketing-checklist "https://wordpress.org/support/plugin/seo-marketing-checklist") 
 
-For more information about the plugin please visit [https://pressreleaseviews.com](https://pressreleaseviews.com "https://pressreleaseviews.com")
+For more information about the plugin please visit [https://wireaccess.net](https://wireaccess.net "https://wireaccess.net")
 
 
 == Installation ==
@@ -41,7 +41,7 @@ This plugin is available for free under the GNU General Public License, Version 
 
 = What is the latest tested version of WordPress this is compatible with? =
 
-This plugin has been tested up to version 5.4 of WordPress.
+This plugin has been tested up to version 7.1 of WordPress.
 
 = Does this plugin have any issues with any other plugins or themes? =
 

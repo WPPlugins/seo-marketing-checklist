@@ -3,11 +3,11 @@
  * Seo Marketing Checklist
  *
  * Plugin Name:       Seo Marketing Checklist
- * Plugin URI:        https://pressreleaseviews.com/contact-us
+ * Plugin URI:        https://wireaccess.net/contact-us
  * Description:       Seo Marketing Checklist is a simple checklist you can use to easily advertise and promote your website.
- * Version:           2.3
+ * Version:           2.4
  * Author:            lightimagemedia
- * Author URI:        https://pressreleaseviews.com
+ * Author URI:        https://wireaccess.net
  * License:           GPL-2.0+
  * License URI:       http://www.gnu.org/licenses/gpl-2.0.txt
  * Text Domain:       seo-marketing-checklist
@@ -31,7 +31,7 @@ define("SEOMARKETINGCHECKLIST_EXEC",true);
 define("SEOMARKETINGCHECKLIST_PATH",dirname(__FILE__));
 define("SEOMARKETINGCHECKLIST_DIR",basename(SEOMARKETINGCHECKLIST_PATH));
 define("SEOMARKETINGCHECKLIST_URL",plugins_url("/",__FILE__));
-define("SEOMARKETINGCHECKLIST_VERSION","2.3"); 
+define("SEOMARKETINGCHECKLIST_VERSION","2.4"); 
 
 /**
  * Debug Mode
@@ -45,7 +45,7 @@ define("SEOMARKETINGCHECKLIST_DEBUG",false);  //change false for distribution
  * @author lightimagemedia
  *
  * @access public
- * @version 2.3
+ * @version 2.4
  * @package Seo Marketing Checklist
  *
  **/
@@ -199,7 +199,7 @@ table#t01 th {
 			<button class="<?php echo esc_attr('tablinks') ?>" onclick="openTabs(<?php echo esc_attr('event') ?>, '<?php echo esc_attr('Help') ?>')" id="defaultOpen">Plugin Installation</button>
 		
 		
-	<button class="<?php echo esc_attr('tablinks') ?>" onclick="openTabs(<?php echo esc_attr('event') ?>, '<?php echo esc_attr('About') ?>')">About Press Release Reviews</button>
+	<button class="<?php echo esc_attr('tablinks') ?>" onclick="openTabs(<?php echo esc_attr('event') ?>, '<?php echo esc_attr('About') ?>')">About Wire Access Distribution Services</button>
 		
 	</div>
 	
@@ -668,26 +668,24 @@ table#t01 th {
 	
 <div id="About" class="<?php echo esc_attr('tabcontent') ?>">
 		
- <h1 style="<?php echo esc_attr('color:#4d4d4d; font-size:33px; font-weight:bold;') ?>"><?php esc_html_e('About', 'seo-marketing-checklist') ?></h1> 
+ <h1 style="<?php echo esc_attr('color:#4d4d4d; font-size:33px; font-weight:bold;') ?>"><?php esc_html_e('About', 'press-release-distribution') ?></h1> 
 <p style="<?php echo esc_attr('color:#4d4d4d; font-size: 17px;') ?>">
 	
-Press release distribution services<br>
+<strong>Press release distribution services</strong>
+	<br>
 Find the best press release distribution services available online. Distribute your press release top news outlets. Submit a press release to AP News, Yahoo Finance, USA Today, Business Insider or Digital Journal.
 <br><br>
-Graphic design services<br>
+<strong>Graphic design services</strong>
+	<br>
 Hire a graphic designer to create an Ad graphic for your next press release. High quality banner ad design services available online. Multiple color and text variations for split testing and optimizing conversions - Ad Design Services - Conversion optimization services
 <br><br>
-Copy writing services<br>
+	<strong>Copy writing services</strong>
+	<br>
 Increase views of your press release with unique and well written content.
 Copy Writing Services - Online press release writing services
 <br><br>
 
-<?php echo sprintf(
-	/* translators: %s: Link */
-    esc_html__( 'To learn more please visit %s', 'seo-marketing-checklist' ),
-    '<a href="https://pressreleaseviews.com" target="_blank">' . esc_html__( 'https://pressreleaseviews.com', 'seo-marketing-checklist' ) . '</a>' ); ?> 
-	
-	
+<img width="70%" src="<?php echo esc_url(SEOMARKETINGCHECKLIST_URL); ?>/assets/wire-access.png">
 	</p>
 	
 	
