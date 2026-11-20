@@ -5,7 +5,7 @@
  * Plugin Name:       Seo Marketing Checklist
  * Plugin URI:        https://wireaccess.net/contact-us
  * Description:       Seo Marketing Checklist is a simple checklist you can use to easily advertise and promote your website.
- * Version:           2.4
+ * Version:           2.5
  * Author:            lightimagemedia
  * Author URI:        https://wireaccess.net
  * License:           GPL-2.0+
@@ -31,7 +31,7 @@ define("SEOMARKETINGCHECKLIST_EXEC",true);
 define("SEOMARKETINGCHECKLIST_PATH",dirname(__FILE__));
 define("SEOMARKETINGCHECKLIST_DIR",basename(SEOMARKETINGCHECKLIST_PATH));
 define("SEOMARKETINGCHECKLIST_URL",plugins_url("/",__FILE__));
-define("SEOMARKETINGCHECKLIST_VERSION","2.4"); 
+define("SEOMARKETINGCHECKLIST_VERSION","2.5"); 
 
 /**
  * Debug Mode
@@ -45,7 +45,7 @@ define("SEOMARKETINGCHECKLIST_DEBUG",false);  //change false for distribution
  * @author lightimagemedia
  *
  * @access public
- * @version 2.4
+ * @version 2.5
  * @package Seo Marketing Checklist
  *
  **/
@@ -685,7 +685,7 @@ Increase views of your press release with unique and well written content.
 Copy Writing Services - Online press release writing services
 <br><br>
 
-<img width="70%" src="<?php echo esc_url(SEOMARKETINGCHECKLIST_URL); ?>/assets/wire-access.png">
+<img width="70%" src="<?php echo esc_url(SEOMARKETINGCHECKLIST_URL); ?>assets/wire-access.png">
 	</p>
 	
 	
