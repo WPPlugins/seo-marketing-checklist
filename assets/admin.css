@@ -1,0 +1,235 @@
+/* SEO PLUGIN — settings page checklist */
+
+.ai-seo-wrap {
+	max-width: 980px;
+}
+
+/* Reset interference from theme/plugin styles that globally target
+   table/th/td (the checklist plugin does this). */
+.ai-seo-checklist,
+.ai-seo-checklist table,
+.ai-seo-checklist th,
+.ai-seo-checklist td {
+	border: none;
+	font-weight: normal;
+	font-size: 13px;
+	text-align: left;
+	width: auto;
+}
+
+.ai-seo-checklist {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	padding: 8px 20px 16px;
+	margin: 16px 0;
+}
+
+.ai-seo-checklist {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	padding: 8px 20px 16px;
+	margin: 16px 0;
+}
+
+	.ai-seo-checklist-item {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 16px;
+	padding: 14px 0;
+	border-bottom: 1px solid #f0f0f1;
+}
+
+.ai-seo-checklist-item:last-child {
+	border-bottom: none;
+}
+
+/* Inline document editor inside a checklist row (always visible so the
+   document can be prepared before the feature is switched on) */
+.ai-seo-doc-editor {
+	flex: 1 1 100%;
+	margin: 10px 0 4px;
+	width: 100%;
+}
+
+.ai-seo-doc-editor label {
+	display: block;
+	margin-bottom: 4px;
+	color: #50575e;
+	font-size: 12px;
+}
+
+.ai-seo-doc-editor textarea {
+	width: 100%;
+	max-width: 760px;
+	font-family: Consolas, Monaco, monospace;
+	font-size: 12px;
+	line-height: 1.5;
+	background: #fdfdfd;
+}
+
+/* Dim (but keep visible) the editor while the document is disabled */
+.ai-seo-item-off .ai-seo-doc-editor {
+	opacity: 0.75;
+}
+
+.ai-seo-item-off .ai-seo-doc-editor label::after {
+	content: " (document is currently disabled — flip the toggle to serve it)";
+	font-style: italic;
+}
+
+.ai-seo-checklist-main {
+	flex: 1;
+	min-width: 0;
+}
+
+.ai-seo-checklist-title {
+	margin: 0 0 4px;
+	font-weight: 600;
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	flex-wrap: wrap;
+}
+
+.ai-seo-checklist-desc {
+	margin: 0;
+	color: #50575e;
+	font-size: 13px;
+}
+
+.ai-seo-status-dot {
+	width: 10px;
+	height: 10px;
+	border-radius: 50%;
+	background: #dcdcde;
+	flex: 0 0 auto;
+}
+
+.ai-seo-item-ok .ai-seo-status-dot {
+	background: #00a32a;
+}
+
+.ai-seo-item-missing .ai-seo-status-dot {
+	background: #dba617;
+}
+
+.ai-seo-item-broken .ai-seo-status-dot {
+	background: #d63638;
+}
+
+.ai-seo-item-broken {
+	background: #fcf0f1;
+	border-radius: 6px;
+	padding-left: 12px;
+	padding-right: 12px;
+}
+
+.ai-seo-item-off .ai-seo-status-dot {
+	background: #dcdcde;
+}
+
+.ai-seo-path {
+	font-size: 12px;
+	font-weight: 400;
+	background: #f0f0f1;
+	border-radius: 3px;
+	padding: 2px 6px;
+	color: #50575e;
+}
+
+.ai-seo-path a {
+	text-decoration: none;
+}
+
+.ai-seo-path-disabled {
+	opacity: 0.55;
+}
+
+.ai-seo-pill {
+	display: inline-block;
+	font-size: 12px;
+	padding: 3px 10px;
+	border-radius: 12px;
+	background: #f0f0f1;
+	color: #50575e;
+}
+
+.ai-seo-pill-on {
+	background: #edfaef;
+	color: #00a32a;
+	font-weight: 600;
+}
+
+.ai-seo-checklist-action {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	flex: 0 0 auto;
+}
+
+.ai-seo-toggle-status {
+	font-size: 12px;
+	color: #787c82;
+	min-width: 52px;
+}
+
+/* Toggle switch */
+.ai-seo-switch {
+	position: relative;
+	display: inline-block;
+	width: 44px;
+	height: 24px;
+	margin: 0;
+}
+
+.ai-seo-switch input {
+	opacity: 0;
+	width: 44px;
+	height: 24px;
+	margin: 0;
+	position: absolute;
+	cursor: pointer;
+}
+
+.ai-seo-slider {
+	position: absolute;
+	inset: 0;
+	background: #c3c4c7;
+	border-radius: 24px;
+	transition: background 0.2s;
+	pointer-events: none;
+}
+
+.ai-seo-slider::before {
+	content: "";
+	position: absolute;
+	width: 18px;
+	height: 18px;
+	left: 3px;
+	top: 3px;
+	background: #fff;
+	border-radius: 50%;
+	transition: transform 0.2s;
+	box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+.ai-seo-switch input:checked + .ai-seo-slider {
+	background: #00a32a;
+}
+
+.ai-seo-switch input:checked + .ai-seo-slider::before {
+	transform: translateX(20px);
+}
+
+.ai-seo-switch input:focus-visible + .ai-seo-slider {
+	outline: 2px solid #2271b1;
+	outline-offset: 2px;
+}
+
+.ai-seo-inline-form {
+	display: inline-block;
+	margin: 0;
+}

@@ -1,0 +1,352 @@
+# Translation of ai-seo-plugin
+msgid ""
+msgstr ""
+"Project-Id-Version: ai-seo-plugin 2.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Create-Date: 2026-12-29 10:14+0000\n"
+"PO-Revision-Date: 2026-12-29 10:14+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_CN\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Domain: ai-seo-plugin\n"
+
+#: AI SEO toolkit
+msgid "A custom JSON discovery document listing these resources. Edit valid JSON to change the links or description; this is not a universal discovery standard."
+msgstr "A custom JSON discovery document listing these resources. Edit valid JSON to change the links or description; this is not a universal discovery standard."
+
+#: AI SEO toolkit
+msgid "A live WordPress sitemap was found and is being served."
+msgstr "检测到正在运行的 WordPress 站点地图。"
+
+#: AI SEO toolkit
+msgid "A live checklist of the AI discovery files, sitemap, and social tags this plugin manages. Each item is disabled until you switch it on — nothing is served publicly until you enable it."
+msgstr "本插件管理的 AI 发现文件、站点地图和社交标签的实时清单。每个项目在您开启之前均处于禁用状态——启用之前不会向公众提供任何内容。"
+
+#: AI SEO toolkit
+msgid "A public Markdown history of your site. Add dated entries when your site changes."
+msgstr "A public Markdown history of your site. Add dated entries when your site changes."
+
+#: AI SEO toolkit
+msgid "A short introduction and links for language-model crawlers. Use Markdown; list the pages you want them to discover."
+msgstr "A short introduction and links for language-model crawlers. Use Markdown; list the pages you want them to discover."
+
+#: AI SEO toolkit
+msgid "A site icon is set. It will be used as the social image fallback."
+msgstr "A site icon is set. It will be used as the social image fallback."
+
+#: AI SEO toolkit
+msgid "A site icon is what browsers, bookmarks, and social shares show as your tiny logo. It is also the fallback image for social tags when a page has no featured image. Check whether one is set; if not, set one under Appearance > Customize > Site Identity."
+msgstr "A site icon is what browsers, bookmarks, and social shares show as your tiny logo. It is also the fallback image for social tags when a page has no featured image. Check whether one is set; if not, set one under Appearance > Customize > Site Identity."
+
+#: AI SEO toolkit
+msgid "A sitemap from another plugin or the server was found and is being served."
+msgstr "检测到来自其他插件或服务器的站点地图，并且正在运行。"
+
+#: AI SEO toolkit
+msgid "AI SEO PLUGIN"
+msgstr "AI SEO 插件"
+
+#: AI SEO toolkit
+msgid "AI crawlers"
+msgstr "AI 爬虫"
+
+#: AI SEO toolkit
+msgid "Active"
+msgstr "生效中"
+
+#: AI SEO toolkit
+msgid "Adds a <link rel=\"canonical\"> tag telling search engines the one true address of each page. This prevents duplicate-content problems when the same page is reachable under several URLs — one of the most common SEO issues."
+msgstr "Adds a <link rel=\"canonical\"> tag telling search engines the one true address of each page. This prevents duplicate-content problems when the same page is reachable under several URLs — one of the most common SEO issues."
+
+#: AI SEO toolkit
+msgid "Adds a robots meta tag that explicitly tells search engines to index pages, follow links, and allow large image previews in Google Discover and search results. Enable this if your theme or another plugin emits conflicting or missing robots directives."
+msgstr "Adds a robots meta tag that explicitly tells search engines to index pages, follow links, and allow large image previews in Google Discover and search results. Enable this if your theme or another plugin emits conflicting or missing robots directives."
+
+#: AI SEO toolkit
+msgid "Adds the verification meta tags that prove to Google Search Console, Bing Webmaster Tools and Pinterest that you own this site. Paste each code below, then enable this item. Verification is required before those tools will show you your site data."
+msgstr "Adds the verification meta tags that prove to Google Search Console, Bing Webmaster Tools and Pinterest that you own this site. Paste each code below, then enable this item. Verification is required before those tools will show you your site data."
+
+#: AI SEO toolkit
+msgid "Allow AI crawlers (ChatGPT, Claude, Perplexity, and others) to access my site"
+msgstr "Allow AI crawlers (ChatGPT, Claude, Perplexity, and others) to access my site"
+
+#: AI SEO toolkit
+msgid "Allowing AI crawlers means your content can appear in AI answers and be used for training. Blocking keeps your content out of AI systems but may also reduce visibility in AI-driven search. This choice pairs with the llms.txt document above, which invites crawlers in."
+msgstr "Allowing AI crawlers means your content can appear in AI answers and be used for training. Blocking keeps your content out of AI systems but may also reduce visibility in AI-driven search. This choice pairs with the llms.txt document above, which invites crawlers in."
+
+#: AI SEO toolkit
+msgid "Already active"
+msgstr "Already active"
+
+#: AI SEO toolkit
+msgid "An expanded Markdown guide to your site. Add useful public content or links; do not include private information."
+msgstr "An expanded Markdown guide to your site. Add useful public content or links; do not include private information."
+
+#: AI SEO toolkit
+msgid "Bing Webmaster Tools"
+msgstr "Bing 站长工具"
+
+#: AI SEO toolkit
+msgid "Block AI crawlers from accessing my site"
+msgstr "阻止 AI 爬虫访问本网站"
+
+#: AI SEO toolkit
+msgid "Canonical URLs"
+msgstr "规范链接（Canonical URL）"
+
+#: AI SEO toolkit
+msgid "Choose how this plugin handles robots.txt and whether AI crawlers may access your site."
+msgstr "Choose how this plugin handles robots.txt and whether AI crawlers may access your site."
+
+#: AI SEO toolkit
+msgid "Custom rules"
+msgstr "自定义规则"
+
+#: AI SEO toolkit
+msgid "Default meta description"
+msgstr "默认 meta 描述"
+
+#: AI SEO toolkit
+msgid "Disabled"
+msgstr "已禁用"
+
+#: AI SEO toolkit
+msgid "Discovery JSON must be a valid JSON object. Its previous value was retained."
+msgstr "Discovery JSON must be a valid JSON object. Its previous value was retained."
+
+#: AI SEO toolkit
+msgid "Discovery documents"
+msgstr "发现文档"
+
+#: AI SEO toolkit
+msgid "Do not manage robots.txt (leave it to my server or another plugin)"
+msgstr "不管理 robots.txt（交由服务器或其他插件处理）"
+
+#: AI SEO toolkit
+msgid "Each document is only served once its toggle above is on."
+msgstr "Each document is only served once its toggle above is on."
+
+#: AI SEO toolkit
+msgid "Enable %s"
+msgstr "启用 %s"
+
+#: AI SEO toolkit
+msgid "Enable and create sitemap"
+msgstr "启用并创建站点地图"
+
+#: AI SEO toolkit
+msgid "Enable each item individually — nothing is live until you switch it on here."
+msgstr "Enable each item individually — nothing is live until you switch it on here."
+
+#: AI SEO toolkit
+msgid "Enabled"
+msgstr "已启用"
+
+#: AI SEO toolkit
+msgid "Enabled by this plugin"
+msgstr "Enabled by this plugin"
+
+#: AI SEO toolkit
+msgid "Every item below is disabled by default. Nothing is served, generated, or output until you switch it on and save. Safe to use alongside another SEO plugin: only enable the items your existing plugin does not already cover, and leave the rest off to avoid duplicate tags."
+msgstr "以下所有项目默认禁用。在您开启并保存之前，不会提供、生成或输出任何内容。与其他 SEO 插件同用是安全的：仅启用现有插件未涵盖的项目，其余保持关闭以避免重复标签。"
+
+#: AI SEO toolkit
+msgid "Favicon / site icon"
+msgstr "网站图标（Favicon）"
+
+#: AI SEO toolkit
+msgid "From Bing Webmaster Tools: paste the content value of its meta tag."
+msgstr "From Bing Webmaster Tools: paste the content value of its meta tag."
+
+#: AI SEO toolkit
+msgid "From Pinterest: paste the content value of its meta tag."
+msgstr "From Pinterest: paste the content value of its meta tag."
+
+#: AI SEO toolkit
+msgid "From Search Console: choose the HTML tag method and paste only the content value, for example abc123..."
+msgstr "From Search Console: choose the HTML tag method and paste only the content value, for example abc123..."
+
+#: AI SEO toolkit
+msgid "Generate robots.txt with this plugin (recommended)"
+msgstr "由本插件生成 robots.txt（推荐）"
+
+#: AI SEO toolkit
+msgid "Google Search Console"
+msgstr "Google Search Console"
+
+#: AI SEO toolkit
+msgid "If a physical robots.txt file exists in your web root, it always takes priority. Delete that file for this generator to serve your settings."
+msgstr "If a physical robots.txt file exists in your web root, it always takes priority. Delete that file for this generator to serve your settings."
+
+#: AI SEO toolkit
+msgid "Instructions and context for agents visiting your site. Edit this Markdown to describe appropriate access and useful resources."
+msgstr "Instructions and context for agents visiting your site. Edit this Markdown to describe appropriate access and useful resources."
+
+#: AI SEO toolkit
+msgid "Loaded %d models. Click the Model field to choose one."
+msgstr "Loaded %d models. Click the Model field to choose one."
+
+#: AI SEO toolkit
+msgid "Maximum AI requests each user can make per hour, to help control provider costs. Enter a value from 1 to %1$d, or 0 for no limit. Values above %1$d are capped."
+msgstr "Maximum AI requests each user can make per hour, to help control provider costs. Enter a value from 1 to %1$d, or 0 for no limit. Values above %1$d are capped."
+
+#: AI SEO toolkit
+msgid "Needs attention"
+msgstr "需要注意"
+
+#: AI SEO toolkit
+msgid "No live sitemap was detected on your site. Enable the built-in generator:"
+msgstr "No live sitemap was detected on your site. Enable the built-in generator:"
+
+#: AI SEO toolkit
+msgid "No live sitemap was detected. This plugin can generate one for you — it lists every public post and page on your site so crawlers can discover them."
+msgstr "未检测到有效的站点地图。本插件可以为您生成一个——它会列出网站上所有公开的文章和页面，方便爬虫发现。"
+
+#: AI SEO toolkit
+msgid "No site icon is set. Social shares will have no image fallback."
+msgstr "No site icon is set. Social shares will have no image fallback."
+
+#: AI SEO toolkit
+msgid "Note: a physical robots.txt file exists in your web root and takes priority over this generator."
+msgstr "Note: a physical robots.txt file exists in your web root and takes priority over this generator."
+
+#: AI SEO toolkit
+msgid "Open Graph and X / Twitter tags"
+msgstr "Open Graph 和 X / Twitter 标签"
+
+#: AI SEO toolkit
+msgid "Optional. One directive per line, for example: Disallow: /private/ — or User-agent: Bingbot with an Allow line beneath it. Lines that do not look like valid robots.txt directives are ignored when saved. Edit the text here and click Save settings to store your changes."
+msgstr "Optional. One directive per line, for example: Disallow: /private/ — or User-agent: Bingbot with an Allow line beneath it. Lines that do not look like valid robots.txt directives are ignored when saved. Edit the text here and click Save settings to store your changes."
+
+#: AI SEO toolkit
+msgid "Output social tags"
+msgstr "输出社交标签"
+
+#: AI SEO toolkit
+msgid "Outputs a <meta name=\"description\"> tag for every public page. It uses the page excerpt when one is written, and falls back to your site tagline when it is not — so no page is ever sent to search results without a description."
+msgstr "Outputs a <meta name=\"description\"> tag for every public page. It uses the page excerpt when one is written, and falls back to your site tagline when it is not — so no page is ever sent to search results without a description."
+
+#: AI SEO toolkit
+msgid "Paste the verification codes from each service, then enable the Site verification tags item in the checklist. You can edit the fields directly and click Save settings to store them."
+msgstr "Paste the verification codes from each service, then enable the Site verification tags item in the checklist. You can edit the fields directly and click Save settings to store them."
+
+#: AI SEO toolkit
+msgid "Pinterest"
+msgstr "Pinterest"
+
+#: AI SEO toolkit
+msgid "RSS feed"
+msgstr "RSS feed"
+
+#: AI SEO toolkit
+msgid "Search engine indexing controls"
+msgstr "搜索引擎收录控制"
+
+#: AI SEO toolkit
+msgid "Search engine visibility is disabled; the plugin will not serve its documents or social tags until it is enabled."
+msgstr "Search engine visibility is disabled; the plugin will not serve its documents or social tags until it is enabled."
+
+#: AI SEO toolkit
+msgid "Set a site icon"
+msgstr "Set a site icon"
+
+#: AI SEO toolkit
+msgid "Setup checklist"
+msgstr "设置清单"
+
+#: AI SEO toolkit
+msgid "Site verification codes"
+msgstr "站点验证代码"
+
+#: AI SEO toolkit
+msgid "Site verification tags"
+msgstr "站点验证标签"
+
+#: AI SEO toolkit
+msgid "Sitemap"
+msgstr "站点地图"
+
+#: AI SEO toolkit
+msgid "Sitemap no longer responding"
+msgstr "站点地图不再响应"
+
+#: AI SEO toolkit
+msgid "The plugin changes nothing on your site until you enable the feature yourself."
+msgstr "在您自行启用某项功能之前，插件不会对您的网站进行任何更改。"
+
+#: AI SEO toolkit
+msgid "The sitemap at %1$s was working but is no longer responding (detected %2$s). Check your SEO plugin or server configuration, or re-enable the built-in generator."
+msgstr "The sitemap at %1$s was working but is no longer responding (detected %2$s). Check your SEO plugin or server configuration, or re-enable the built-in generator."
+
+#: AI SEO toolkit
+msgid "The sitemap at %1$s was working but is no longer responding (detected %2$s). Check your sitemap settings or re-enable the built-in generator."
+msgstr "位于 %1$s 的站点地图此前正常工作，但现在不再响应（检测于 %2$s）。请检查站点地图设置或重新启用内置生成器。"
+
+#: AI SEO toolkit
+msgid "These tags describe each public page when shared. Use {title}, {description}, {url}, {image}, {site_name}, or {type} for page-specific values. Leave a field empty to omit that tag. Image and URL fields must resolve to full URLs. Disable these tags if another SEO plugin already produces them. Edit the values directly and click Save settings to store your changes."
+msgstr "These tags describe each public page when shared. Use {title}, {description}, {url}, {image}, {site_name}, or {type} for page-specific values. Leave a field empty to omit that tag. Image and URL fields must resolve to full URLs. Disable these tags if another SEO plugin already produces them. Edit the values directly and click Save settings to store your changes."
+
+#: AI SEO toolkit
+msgid "This plugin’s sitemap is enabled and being served."
+msgstr "本插件的站点地图已启用并正在运行。"
+
+#: AI SEO toolkit
+msgid "Tip: og:locale is the language/region tag for shares, e.g. en_US or de_DE — leave it empty and Facebook will infer it."
+msgstr "Tip: og:locale is the language/region tag for shares, e.g. en_US or de_DE — leave it empty and Facebook will infer it."
+
+#: AI SEO toolkit
+msgid "View feed"
+msgstr "查看订阅源"
+
+#: AI SEO toolkit
+msgid "View public file"
+msgstr "查看公开文件"
+
+#: AI SEO toolkit
+msgid "View robots.txt"
+msgstr "查看 robots.txt"
+
+#: AI SEO toolkit
+msgid "View sitemap"
+msgstr "查看站点地图"
+
+#: AI SEO toolkit
+msgid "You can edit each tag value directly in its text field. Click the Save settings button at the bottom of this page to save your changes."
+msgstr "You can edit each tag value directly in its text field. Click the Save settings button at the bottom of this page to save your changes."
+
+#: AI SEO toolkit
+msgid "You can edit this document directly in the text field below. When you are finished, click the Save settings button at the bottom of this page to save your changes."
+msgstr "You can edit this document directly in the text field below. When you are finished, click the Save settings button at the bottom of this page to save your changes."
+
+#: AI SEO toolkit
+msgid "Your RSS feed (yoursite.com/feed) lets subscribers, readers, and AI aggregators follow your content automatically. This check verifies the feed is live. Feeds are enabled in WordPress by default under Settings > Reading."
+msgstr "Your RSS feed (yoursite.com/feed) lets subscribers, readers, and AI aggregators follow your content automatically. This check verifies the feed is live. Feeds are enabled in WordPress by default under Settings > Reading."
+
+#: AI SEO toolkit
+msgid "Your feed did not respond or returned an error. Check Settings > Reading and your permalink settings."
+msgstr "Your feed did not respond or returned an error. Check Settings > Reading and your permalink settings."
+
+#: AI SEO toolkit
+msgid "Your feed is live and responding."
+msgstr "Your feed is live and responding."
+
+#: AI SEO toolkit
+msgid "Your web server must route these paths to WordPress. Existing files or server rules can override the virtual documents. Saved documents keep their URLs, so update them if your site address changes."
+msgstr "Your web server must route these paths to WordPress. Existing files or server rules can override the virtual documents. Saved documents keep their URLs, so update them if your site address changes."
+
+#: AI SEO toolkit
+msgid "robots.txt handling"
+msgstr "robots.txt 处理方式"
+
+#: AI SEO toolkit
+msgid "robots.txt management"
+msgstr "robots.txt 管理"
+
+#: AI SEO toolkit
+msgid "robots.txt tells every crawler — including AI crawlers — what they may access. This plugin can generate it for you: choose whether AI crawlers (ChatGPT, Claude, Perplexity and others) are allowed or blocked, and add your own rules. If a physical robots.txt file already exists in your web root, it takes priority and this generator only applies when WordPress serves the file."
+msgstr "robots.txt tells every crawler — including AI crawlers — what they may access. This plugin can generate it for you: choose whether AI crawlers (ChatGPT, Claude, Perplexity and others) are allowed or blocked, and add your own rules. If a physical robots.txt file already exists in your web root, it takes priority and this generator only applies when WordPress serves the file."
+
